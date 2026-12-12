@@ -103,7 +103,7 @@ type FSharpSnapshotGenerator
                     stringBuilder {
                         if leadingNewLine then ""
 
-                        (code.Fragment(c, builderName, false))
+                        (code.Fragment(c, Some builderName, false))
                         + " |> ignore"
                     }
 
@@ -114,7 +114,7 @@ type FSharpSnapshotGenerator
                     ""
 
         let buildTypeQualifiedCall call =
-            code.Fragment(call, builderName, typeQualified = true)
+            code.Fragment(call, Some builderName, typeQualified = true)
             + " |> ignore"
 
         let typeQualifiedCalls =
