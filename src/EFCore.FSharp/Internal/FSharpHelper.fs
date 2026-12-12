@@ -726,8 +726,8 @@ type FSharpHelper(relationalTypeMappingSource: IRelationalTypeMappingSource) =
 
 
     interface ICSharpHelper with
-        member this.Fragment(fragment: IMethodCallCodeFragment, instanceIdentifier: string, typeQualified: bool) =
-            this.buildFragment (fragment :?> MethodCallCodeFragment, typeQualified, instanceIdentifier, 0)
+        member this.Fragment(fragment: IMethodCallCodeFragment, instanceIdentifier: string option, typeQualified: bool) =
+            this.buildFragment (fragment :?> MethodCallCodeFragment, typeQualified, instanceIdentifier.GetValueOrDefault(), 0)
 
         member this.Fragment(fragment: IMethodCallCodeFragment, indent: int) =
             this.buildFragment (fragment :?> MethodCallCodeFragment, false, null, indent)
