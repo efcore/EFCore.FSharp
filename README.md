@@ -4,11 +4,21 @@ Add F# design time support to EF Core.
 
 For a basic introduction to running code-first migrations, please see the [getting started](GETTING_STARTED.md) guide.
 
+Contributions are welcome - see [CONTRIBUTING.md](CONTRIBUTING.md) for build instructions and how to get involved.
+
+---
+
+## Project status
+
+EFCore.FSharp is actively maintained and tracks the current EF Core release. Each major version targets the matching EF Core major version - the current release is 10.0.0 on .NET 10 and EF Core 10 (see [CHANGELOG.md](CHANGELOG.md)).
+
+The project is maintained by volunteers. If you are interested in helping maintain it, for example with bug fixes, reviews, issue triage, dependency updates, or releases, see the Maintenance section in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ---
 
 ## Builds
 
-[![Build Status](https://img.shields.io/endpoint.svg?url=https%3A%2F%2Factions-badge.atrox.dev%2Fefcore%2FEFCore.FSharp%2Fbadge&style=for-the-badge)](https://actions-badge.atrox.dev/efcore/EFCore.FSharp/goto)
+[![Build Status](https://github.com/efcore/EFCore.FSharp/actions/workflows/build.yml/badge.svg)](https://github.com/efcore/EFCore.FSharp/actions/workflows/build.yml)
 
 ## NuGet 
 
